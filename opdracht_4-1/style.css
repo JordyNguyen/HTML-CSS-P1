@@ -1,0 +1,19 @@
+h2 {
+    font-size: 56px;
+    color: #9000ff;
+    font-weight: bold;
+    font-family: ftltlt;
+}
+p{ 
+    color: #0d0303;
+    font-size: 28px;
+    font-family: ftltlt;
+}
+a{
+    color: #7272dd;
+    text-decoration: none;
+
+}
+.section-paragraph{
+    font-weight: bold; 
+}
